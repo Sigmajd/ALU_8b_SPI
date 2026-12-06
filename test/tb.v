@@ -28,7 +28,7 @@ module tb ();
 `endif
 
   // Replace tt_um_example with your module name:
-  alu_8bit_spi_die user_project (
+  tt_um_alu_8bit_spi_die user_project (
 
       // Include power ports for the Gate Level test:
 `ifdef GL_TEST
