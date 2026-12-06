@@ -1,4 +1,4 @@
-module alu_8bit_spi_die (
+module tt_um_alu_8bit_spi_die (
     // 4 Entradas dedicadas del DIE (0 GPIOs usados de los 8 disponibles)
     input  wire        enable,     // Habilitación general del bloque
     input  wire        sck,        // Reloj SPI (captura en flanco ascendente)
